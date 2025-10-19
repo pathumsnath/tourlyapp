@@ -1,0 +1,8 @@
+# Dependencies
+/node_modules
+
+# Expo/Metro/Caching
+.expo/
+.DS_Store
+npm-debug.*
+yarn-error.*
